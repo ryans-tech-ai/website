@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/342244091974788161/models/m-46b0bb88c5434ae0b0a76e96838b41aa/artifacts
+creation_timestamp: 1758204385045
+experiment_id: '342244091974788161'
+last_updated_timestamp: 1758204391608
+model_id: m-46b0bb88c5434ae0b0a76e96838b41aa
+model_type: null
+name: customers_model
+source_run_id: 4666bfef0adf442788bcab4b385d1eba
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/0/6e74d8019e3d475cb772c05dcb9d5a2d/artifacts
+end_time: 1758206733213
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6e74d8019e3d475cb772c05dcb9d5a2d
+run_name: capable-fish-747
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758206707294
+status: 4
+tags: []
+user_id: myleskitur

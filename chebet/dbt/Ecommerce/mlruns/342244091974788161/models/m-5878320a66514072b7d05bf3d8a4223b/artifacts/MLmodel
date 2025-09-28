@@ -1,0 +1,21 @@
+artifact_path: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/342244091974788161/models/m-5878320a66514072b7d05bf3d8a4223b/artifacts
+flavors:
+  lightgbm:
+    code: null
+    data: model.pkl
+    lgb_version: 4.6.0
+    model_class: lightgbm.sklearn.LGBMRegressor
+  python_function:
+    data: model.pkl
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.lightgbm
+    python_version: 3.13.7
+mlflow_version: 3.4.0
+model_id: m-5878320a66514072b7d05bf3d8a4223b
+model_size_bytes: 306464
+model_uuid: m-5878320a66514072b7d05bf3d8a4223b
+prompts: null
+run_id: 4666bfef0adf442788bcab4b385d1eba
+utc_time_created: '2025-09-18 14:06:14.652327'

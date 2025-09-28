@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/342244091974788161/15122f5a634441748982537e1446903d/artifacts
+end_time: 1758204147731
+entry_point_name: ''
+experiment_id: '342244091974788161'
+lifecycle_stage: active
+run_id: 15122f5a634441748982537e1446903d
+run_name: delightful-quail-312
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758204144982
+status: 4
+tags: []
+user_id: myleskitur

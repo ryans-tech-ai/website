@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/0/9a98e28f7a034e4599cab1fbdc5e3884/artifacts
+end_time: 1758206802118
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9a98e28f7a034e4599cab1fbdc5e3884
+run_name: nebulous-snake-194
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758206802076
+status: 4
+tags: []
+user_id: myleskitur

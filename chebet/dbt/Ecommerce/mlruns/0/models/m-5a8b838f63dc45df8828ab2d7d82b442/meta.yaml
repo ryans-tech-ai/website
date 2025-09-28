@@ -1,0 +1,11 @@
+artifact_location: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/0/models/m-5a8b838f63dc45df8828ab2d7d82b442/artifacts
+creation_timestamp: 1758206733193
+experiment_id: '0'
+last_updated_timestamp: 1758206733193
+lifecycle_stage: active
+model_id: m-5a8b838f63dc45df8828ab2d7d82b442
+model_type: null
+name: model
+source_run_id: 6e74d8019e3d475cb772c05dcb9d5a2d
+status: 1
+status_message: null

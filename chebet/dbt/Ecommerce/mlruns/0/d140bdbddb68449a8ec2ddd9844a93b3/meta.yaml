@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/0/d140bdbddb68449a8ec2ddd9844a93b3/artifacts
+end_time: 1758206575430
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d140bdbddb68449a8ec2ddd9844a93b3
+run_name: gaudy-vole-658
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758206554370
+status: 4
+tags: []
+user_id: myleskitur

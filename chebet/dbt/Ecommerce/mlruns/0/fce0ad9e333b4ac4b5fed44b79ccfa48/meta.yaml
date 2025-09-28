@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/myleskitur/chebet/dbt/Ecommerce/mlruns/0/fce0ad9e333b4ac4b5fed44b79ccfa48/artifacts
+end_time: 1758206868974
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fce0ad9e333b4ac4b5fed44b79ccfa48
+run_name: able-zebra-722
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758206819882
+status: 3
+tags: []
+user_id: myleskitur

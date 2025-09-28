@@ -1,0 +1,12 @@
+digest: 4cd8e9b1
+name: dataset
+profile: '{"num_rows": 52405, "num_elements": 366835}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "promo", "required": true},
+  {"type": "long", "name": "customers", "required": true}, {"type": "double", "name":
+  "sales_lag_1", "required": true}, {"type": "double", "name": "sales_lag_7", "required":
+  true}, {"type": "double", "name": "sales_lag_30", "required": true}, {"type": "double",
+  "name": "sales_ma_7", "required": true}, {"type": "double", "name": "sales_ma_30",
+  "required": true}]}'
+source: '{"tags": {"mlflow.user": "myleskitur", "mlflow.source.name": "C:\\Users\\myleskitur\\miniconda3\\envs\\dbt-env\\Lib\\site-packages\\ipykernel_launcher.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

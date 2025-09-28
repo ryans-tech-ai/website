@@ -1,0 +1,9 @@
+{
+  "promo": 457,
+  "customers": 1284,
+  "sales_lag_1": 1110,
+  "sales_lag_7": 831,
+  "sales_lag_30": 693,
+  "sales_ma_7": 719,
+  "sales_ma_30": 906
+}
